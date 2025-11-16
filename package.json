@@ -1,0 +1,46 @@
+{
+  "name": "mahima",
+  "version": "0.0.0",
+  "private": true,
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "homepage": "https://github.com/shuvoBoss44/Mahima#readme",
+  "bugs": {
+    "url": "https://github.com/shuvoBoss44/Mahima/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shuvoBoss44/Mahima.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "eslint.config.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.0.6",
+    "framer-motion": "^12.4.2",
+    "lottie-react": "^2.4.1",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-heart": "^1.0.6",
+    "react-router-dom": "^7.1.5",
+    "tailwindcss": "^4.0.6"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.19.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.19.0",
+    "eslint-plugin-react": "^7.37.4",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.18",
+    "globals": "^15.14.0",
+    "vite": "^6.1.0"
+  }
+}
